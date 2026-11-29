@@ -1,6 +1,6 @@
 # 📈 Paper-Trading Dashboard
 
-Stand: **29.11.2026 00:28 UTC** · Spielgeld, keine echten Trades · Start je Bot: 1.000,00 €
+Stand: **29.11.2026 07:59 UTC** · Spielgeld, keine echten Trades · Start je Bot: 1.000,00 €
 
 **Sicher: 3.000,00 €** (+0,00 % auf 3 Bots)  
 **Krass: 3.000,00 €** (+0,00 % auf 3 Bots)  
@@ -8,7 +8,7 @@ größter Einbruch (Durchschnitt aller Gruppen-Bots): **0.0 %**
 
 Vergleichs-Bots zählen in keiner Gruppe mit.
 
-📅 **News-Filter** (keine neuen Einstiege 2 h vor bis 1 h nach): Wed 25.11. 13:30 UTC Core PCE Price Index m/m · Wed 25.11. 13:30 UTC Prelim GDP q/q
+📅 **News-Filter** (keine neuen Einstiege 2 h vor bis 1 h nach): Fri 04.12. 13:30 UTC Average Hourly Earnings m/m · Fri 04.12. 13:30 UTC Non-Farm Employment Change · Fri 04.12. 13:30 UTC Unemployment Rate
 
 📒 **[Trading-Journal](JOURNAL.md)** (Grund jedes Trades) · ✍️ **[Eigene Notizen](NOTIZEN.md)**
 
