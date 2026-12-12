@@ -1,6 +1,6 @@
 # 📈 Paper-Trading Dashboard
 
-Stand: **11.12.2026 20:43 UTC** · Spielgeld, keine echten Trades · Start je Bot: 1.000,00 €
+Stand: **12.12.2026 10:47 UTC** · Spielgeld, keine echten Trades · Start je Bot: 1.000,00 €
 
 **Sicher: 3.000,00 €** (+0,00 % auf 3 Bots)  
 **Krass: 3.000,00 €** (+0,00 % auf 3 Bots)  
