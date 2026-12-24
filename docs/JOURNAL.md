@@ -1,6 +1,6 @@
 # 📒 Trading-Journal
 
-Stand: **23.12.2026 22:15 UTC** · automatisch bei jedem Lauf erstellt · [Dashboard](DASHBOARD.md) · [Eigene Notizen](NOTIZEN.md)
+Stand: **24.12.2026 02:49 UTC** · automatisch bei jedem Lauf erstellt · [Dashboard](DASHBOARD.md) · [Eigene Notizen](NOTIZEN.md)
 
 ## Kennzahlen je Bot
 
@@ -29,6 +29,7 @@ Noch keine abgeschlossenen Trades.
 
 | Tag | Team Ø | Veränderung | Geöffnet | Geschlossen |
 |---|---:|---:|---:|---:|
+| 24.12.2026 | 1.000,00 € | +0,00 % | 0 | 0 |
 | 23.12.2026 | 1.000,00 € | +0,00 % | 0 | 0 |
 | 22.12.2026 | 1.000,00 € | +0,00 % | 0 | 0 |
 | 21.12.2026 | 1.000,00 € | +0,00 % | 0 | 0 |
